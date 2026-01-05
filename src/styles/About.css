@@ -1,0 +1,56 @@
+.about-hero {
+  height: 60vh;
+  background-image: url('https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  margin-bottom: 6rem;
+}
+
+.about-hero h1 {
+  font-size: 4rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.about-story {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  padding-bottom: 6rem;
+}
+
+.story-image {
+  flex: 1;
+}
+
+.story-text {
+  flex: 1;
+}
+
+.story-text h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.story-text p {
+  margin-bottom: 1.5rem;
+  color: var(--color-dark-gray);
+  font-size: 1.1rem;
+}
+
+.signature {
+  font-family: cursive;
+  font-size: 2rem;
+  margin-top: 2rem;
+}
+
+@media (max-width: 900px) {
+  .about-story {
+    flex-direction: column;
+  }
+}
